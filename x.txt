@@ -1,0 +1,8 @@
+how to run
+
+.\venv\Scripts\Activate.ps1
+python app.py
+
+
+Dont make change on other db bro hmm ok bro 
+bro capture agaalaa
